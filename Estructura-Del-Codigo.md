@@ -1,3 +1,5 @@
+
+![tren](https://github.com/user-attachments/assets/8af178cf-773f-409d-9015-146096784ed5)
 # Wiki del Proyecto
 
 ## Estructura del Código
